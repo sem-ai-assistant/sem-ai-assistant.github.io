@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426"><title>SEM Owner Dashboard Preview</title>
+<style>
+:root{--bg:#061222;--panel:#0b1c31;--panel2:#102640;--cyan:#39e6f5;--blue:#348bff;--text:#f4f8ff;--muted:#a9bad0;--line:rgba(111,190,255,.18)}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#061222,#0a1d33);color:var(--text);font:15px/1.5 system-ui,sans-serif}
+header{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:#071526}
+.brand{font-weight:900;letter-spacing:.15em;font-size:20px}.brand b{display:inline-grid;place-items:center;background:linear-gradient(135deg,var(--cyan),var(--blue));color:#041323;border-radius:11px;width:35px;height:35px;margin-right:8px}
+a{color:var(--cyan);text-decoration:none}.wrap{width:min(1120px,92%);margin:34px auto}.top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.muted{color:var(--muted)}.tag{border:1px solid #f0b84b66;color:#ffd98a;background:#8d5a141c;border-radius:999px;padding:6px 11px;font-size:12px;font-weight:700}
+h1{font-size:clamp(28px,5vw,42px);margin:0 0 5px}.notice{margin:22px 0;padding:15px 18px;border:1px solid #f0b84b66;background:#8d5a141c;border-radius:14px;color:#ffe3ae}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:22px 0}.card,.panel{background:linear-gradient(145deg,#102640,#09192b);border:1px solid var(--line);border-radius:18px;padding:20px}.label{color:var(--muted);font-size:13px}.value{font-size:30px;font-weight:850;margin-top:7px}.hint{font-size:12px;color:#8ea9c5;margin-top:5px}
+.cols{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel h2{font-size:18px;margin:0 0 15px}.item{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.status{color:#ffd98a;font-size:12px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-block;padding:10px 14px;border-radius:999px;background:linear-gradient(100deg,var(--cyan),#6aa8ff);color:#041323;font-weight:800}.btn.alt{background:transparent;border:1px solid var(--line);color:var(--text)}
+footer{padding:25px 5%;border-top:1px solid var(--line);color:var(--muted);font-size:13px;margin-top:40px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}@media(max-width:430px){.grid{grid-template-columns:1fr 1fr}.card{padding:14px}.value{font-size:24px}}
+</style></head>
+<body>
+<header><div class="brand"><b>S</b> SEM <span class="muted" style="font-size:12px;font-weight:500;letter-spacing:0"> / OWNER</span></div><a href="index.html">← View public website</a></header>
+<main class="wrap">
+<div class="top"><div><h1>Owner Dashboard</h1><div class="muted">SEM management overview</div></div><span class="tag">PREVIEW — DEMO DATA</span></div>
+<div class="notice"><strong>Important:</strong> This is a visual dashboard preview only. The figures below are examples, not real SEM users, downloads, payments or earnings. A secure owner login and backend database must be connected before public use. Do not treat this page as a private or protected admin area.</div>
+<section class="grid">
+<div class="card"><div class="label">Total users</div><div class="value">—</div><div class="hint">Connect user database</div></div>
+<div class="card"><div class="label">App downloads</div><div class="value">—</div><div class="hint">Connect Play Console / app data</div></div>
+<div class="card"><div class="label">Premium members</div><div class="value">—</div><div class="hint">Connect subscription service</div></div>
+<div class="card"><div class="label">Total earnings</div><div class="value">₹—</div><div class="hint">Connect verified payment reports</div></div>
+</section>
+<div class="cols">
+<section class="panel"><h2>Management sections</h2>
+<div class="item"><div><strong>Users & accounts</strong><div class="muted">View users, account status and access</div></div><span class="status">Backend needed</span></div>
+<div class="item"><div><strong>Free & Premium plans</strong><div class="muted">Manage plan rules and entitlements</div></div><span class="status">Backend needed</span></div>
+<div class="item"><div><strong>Payments & subscriptions</strong><div class="muted">₹20 introductory offer / ₹99 monthly plan</div></div><span class="status">Gateway needed</span></div>
+<div class="item"><div><strong>Ads & revenue</strong><div class="muted">Ad performance and payout reports</div></div><span class="status">Ad network needed</span></div>
+<div class="item"><div><strong>Website settings</strong><div class="muted">Content, launch links and support details</div></div><span class="status">Not connected</span></div>
+</section>
+<aside class="panel"><h2>SEM launch checklist</h2>
+<div class="item"><span>Public website design</span><span class="status">Starter ready</span></div>
+<div class="item"><span>Welcome voice</span><span class="status">Included</span></div>
+<div class="item"><span>Privacy policy</span><span class="status">Draft only</span></div>
+<div class="item"><span>Owner authentication</span><span class="status">Not built</span></div>
+<div class="item"><span>Payment integration</span><span class="status">Not built</span></div>
+<div class="item"><span>Live analytics</span><span class="status">Not connected</span></div>
+<div class="actions" style="margin-top:20px"><a class="btn" href="index.html">Open SEM Website</a><a class="btn alt" href="privacy.html">Review privacy draft</a></div>
+</aside></div>
+</main><footer>SEM Owner Dashboard Preview · For development review only · Not a secure admin system</footer>
+</body></html>
